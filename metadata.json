@@ -1,0 +1,6 @@
+{
+  "name": "Mundo Mágico",
+  "description": "Catálogo e encomendas de papelaria personalizada e lembrancinhas mágicas para festas e eventos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
